@@ -1,4 +1,4 @@
-# Hệ thống đóng học phí iBanking (SOA - TDTU)
+# Hệ thống đóng học phí iBanking
 
 > Đồ án giữa kỳ môn Kiến trúc Hướng Dịch vụ (504070) - Đại học Tôn Đức Thắng.
 > Kiến trúc microservices: Node.js/Express + MySQL + React (Vite), chạy bằng Docker Compose.
